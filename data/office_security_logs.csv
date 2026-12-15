@@ -1,0 +1,481 @@
+timestamp,person_id,person_type,zone_name,entry_method,access_granted,cctv_event,severity,is_threat
+2026-11-01 18:00:00,EMP-115,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-01 21:00:00,EMP-668,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-01 23:00:00,VIS-2550,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-02 00:00:00,EMP-722,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 03:00:00,VIS-3135,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-02 06:00:00,EMP-352,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 07:00:00,VIS-8913,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-02 08:00:00,EMP-535,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 09:00:00,EMP-833,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 10:00:00,EMP-440,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 11:00:00,EMP-647,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 12:00:00,EMP-413,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 13:00:00,EMP-691,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 14:00:00,EMP-700,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 15:00:00,VIS-2644,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-02 16:00:00,EMP-513,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 17:00:00,EMP-406,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 18:00:00,VIS-8438,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-02 19:00:00,EMP-503,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-02 20:00:00,VIS-9817,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-02 21:00:00,EMP-571,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 00:00:00,EMP-290,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 03:00:00,EMP-879,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 06:00:00,VIS-9898,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-03 07:00:00,VIS-7652,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-03 08:00:00,EMP-728,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 09:00:00,EMP-894,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 09:00:00,CONT-436,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-03 10:00:00,EMP-872,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 11:00:00,EMP-667,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 12:00:00,EMP-481,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 13:00:00,VIS-4970,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-03 14:00:00,VIS-3121,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-03 15:00:00,EMP-406,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 16:00:00,EMP-358,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 17:00:00,EMP-652,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 18:00:00,EMP-218,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 19:00:00,EMP-369,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 20:00:00,EMP-387,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-03 21:00:00,EMP-272,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 00:00:00,EMP-528,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 03:00:00,EMP-548,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 06:00:00,EMP-326,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 07:00:00,EMP-698,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 08:00:00,EMP-291,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 09:00:00,EMP-547,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 10:00:00,VIS-4721,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-04 11:00:00,EMP-544,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 12:00:00,EMP-205,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 13:00:00,EMP-370,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 14:00:00,EMP-327,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 15:00:00,EMP-650,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 16:00:00,EMP-858,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 17:00:00,EMP-232,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 18:00:00,EMP-751,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 19:00:00,EMP-802,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 19:00:00,VIS-2149,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-04 20:00:00,EMP-544,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-04 21:00:00,EMP-122,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 00:00:00,EMP-721,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 03:00:00,EMP-404,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 06:00:00,EMP-353,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 07:00:00,EMP-498,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 08:00:00,VIS-5982,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-05 09:00:00,EMP-221,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 10:00:00,EMP-738,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 11:00:00,EMP-319,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 12:00:00,VIS-6828,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-05 13:00:00,EMP-733,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 14:00:00,EMP-652,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 15:00:00,EMP-488,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 16:00:00,EMP-627,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 17:00:00,EMP-608,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 18:00:00,VIS-9599,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-05 19:00:00,EMP-686,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 20:00:00,EMP-698,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-05 21:00:00,EMP-582,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 00:00:00,EMP-252,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 03:00:00,VIS-9912,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-06 05:00:00,CONT-482,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-06 06:00:00,EMP-615,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 07:00:00,EMP-415,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 08:00:00,EMP-288,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 09:00:00,EMP-448,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 10:00:00,VIS-2649,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-06 11:00:00,EMP-543,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 12:00:00,EMP-679,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 13:00:00,EMP-342,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 14:00:00,EMP-450,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 15:00:00,EMP-701,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 16:00:00,EMP-404,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 17:00:00,EMP-838,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 18:00:00,EMP-815,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 19:00:00,EMP-775,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 20:00:00,EMP-429,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-06 21:00:00,EMP-562,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 00:00:00,EMP-873,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 03:00:00,EMP-149,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 06:00:00,EMP-255,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 09:00:00,EMP-670,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 12:00:00,EMP-570,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 15:00:00,EMP-196,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 15:00:00,VIS-2897,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-07 18:00:00,EMP-311,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-07 21:00:00,EMP-183,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 00:00:00,EMP-494,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 03:00:00,EMP-472,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 06:00:00,EMP-348,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 09:00:00,EMP-593,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 12:00:00,EMP-617,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 15:00:00,EMP-782,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 18:00:00,EMP-299,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-08 21:00:00,EMP-850,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 00:00:00,VIS-1914,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 01:00:00,CONT-421,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-09 03:00:00,VIS-4776,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 06:00:00,EMP-606,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 07:00:00,EMP-270,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 08:00:00,EMP-185,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 09:00:00,EMP-249,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 10:00:00,EMP-165,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 11:00:00,VIS-9978,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 12:00:00,EMP-137,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 13:00:00,EMP-222,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 14:00:00,VIS-8031,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 15:00:00,VIS-7538,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 16:00:00,EMP-797,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 17:00:00,VIS-1708,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-09 18:00:00,EMP-816,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 19:00:00,EMP-189,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 20:00:00,EMP-716,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-09 21:00:00,EMP-607,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 00:00:00,EMP-857,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 03:00:00,VIS-7922,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-10 06:00:00,VIS-4391,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-10 07:00:00,EMP-742,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 08:00:00,EMP-741,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 09:00:00,EMP-663,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 10:00:00,EMP-380,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 11:00:00,EMP-817,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 11:00:00,VIS-2336,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-10 12:00:00,VIS-9286,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-10 13:00:00,VIS-2575,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-10 14:00:00,EMP-353,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 15:00:00,EMP-173,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 16:00:00,VIS-5690,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-10 17:00:00,EMP-871,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 18:00:00,EMP-402,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 19:00:00,EMP-124,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 20:00:00,EMP-852,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-10 21:00:00,VIS-1687,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-11 00:00:00,EMP-832,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 03:00:00,EMP-806,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 06:00:00,EMP-825,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 07:00:00,EMP-466,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 08:00:00,EMP-831,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 09:00:00,VIS-2168,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-11 10:00:00,EMP-770,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 11:00:00,EMP-200,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 12:00:00,EMP-835,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 13:00:00,EMP-845,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 14:00:00,EMP-810,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 15:00:00,VIS-5695,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-11 16:00:00,VIS-5862,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-11 17:00:00,VIS-9829,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-11 18:00:00,EMP-244,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 19:00:00,EMP-277,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 20:00:00,EMP-676,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 21:00:00,EMP-149,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-11 21:00:00,CONT-418,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-12 00:00:00,VIS-2705,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-12 03:00:00,EMP-732,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 06:00:00,VIS-5181,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-12 07:00:00,VIS-8581,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-12 08:00:00,EMP-680,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 09:00:00,VIS-9941,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-12 10:00:00,VIS-5036,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-12 11:00:00,EMP-483,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 12:00:00,EMP-854,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 13:00:00,EMP-408,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 14:00:00,EMP-659,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 15:00:00,EMP-247,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 16:00:00,EMP-527,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 17:00:00,EMP-757,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 18:00:00,EMP-402,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 19:00:00,EMP-403,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 20:00:00,EMP-771,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-12 21:00:00,EMP-336,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 00:00:00,VIS-2882,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-13 03:00:00,EMP-604,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 06:00:00,EMP-890,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 07:00:00,EMP-432,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 07:00:00,VIS-2629,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-13 08:00:00,EMP-777,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 09:00:00,EMP-122,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 10:00:00,EMP-478,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 11:00:00,EMP-200,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 12:00:00,EMP-787,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 13:00:00,EMP-776,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 14:00:00,VIS-4224,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-13 15:00:00,EMP-318,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 16:00:00,EMP-812,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 17:00:00,EMP-485,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 18:00:00,VIS-4828,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-13 19:00:00,EMP-317,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 20:00:00,EMP-199,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-13 21:00:00,EMP-750,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 00:00:00,EMP-423,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 03:00:00,EMP-197,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 06:00:00,VIS-9159,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-14 09:00:00,EMP-217,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 12:00:00,EMP-199,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 15:00:00,EMP-516,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 17:00:00,CONT-440,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-14 18:00:00,EMP-321,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-14 21:00:00,EMP-234,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 00:00:00,EMP-633,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 03:00:00,VIS-7166,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-15 06:00:00,EMP-188,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 09:00:00,EMP-705,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 12:00:00,EMP-556,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 15:00:00,VIS-4390,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-15 18:00:00,EMP-801,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-15 21:00:00,EMP-109,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 00:00:00,VIS-7680,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 03:00:00,VIS-7799,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 03:00:00,VIS-2127,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-16 06:00:00,EMP-341,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 07:00:00,EMP-791,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 08:00:00,VIS-6281,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 09:00:00,EMP-787,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 10:00:00,EMP-517,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 11:00:00,EMP-864,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 12:00:00,VIS-1661,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 13:00:00,EMP-463,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 14:00:00,VIS-1144,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 15:00:00,VIS-6347,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 16:00:00,EMP-288,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 17:00:00,EMP-861,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 18:00:00,EMP-727,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 19:00:00,VIS-2179,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-16 20:00:00,EMP-660,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-16 21:00:00,VIS-6798,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-17 00:00:00,EMP-499,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 03:00:00,EMP-873,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 06:00:00,EMP-591,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 07:00:00,EMP-512,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 08:00:00,VIS-3205,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-17 09:00:00,EMP-149,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 10:00:00,EMP-895,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 11:00:00,EMP-558,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 12:00:00,EMP-422,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 13:00:00,EMP-372,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 13:00:00,CONT-417,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-17 14:00:00,EMP-154,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 15:00:00,EMP-772,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 16:00:00,EMP-630,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 17:00:00,EMP-451,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 18:00:00,VIS-2501,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-17 19:00:00,EMP-805,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 20:00:00,EMP-812,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-17 21:00:00,EMP-243,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 00:00:00,VIS-5507,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-18 03:00:00,EMP-288,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 06:00:00,EMP-627,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 07:00:00,VIS-7584,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-18 08:00:00,EMP-515,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 09:00:00,EMP-655,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 10:00:00,EMP-782,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 11:00:00,VIS-1499,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-18 12:00:00,EMP-195,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 13:00:00,EMP-808,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 14:00:00,EMP-464,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 15:00:00,EMP-686,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 16:00:00,VIS-8866,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-18 17:00:00,EMP-709,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 18:00:00,VIS-9113,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-18 19:00:00,EMP-178,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 20:00:00,EMP-437,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 21:00:00,EMP-525,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-18 23:00:00,VIS-2001,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-19 00:00:00,VIS-2667,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-19 03:00:00,EMP-566,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 06:00:00,EMP-692,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 07:00:00,EMP-598,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 08:00:00,EMP-249,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 09:00:00,EMP-273,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 10:00:00,EMP-172,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 11:00:00,VIS-2180,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-19 12:00:00,EMP-161,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 13:00:00,EMP-456,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 14:00:00,EMP-357,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 15:00:00,EMP-159,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 16:00:00,EMP-520,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 17:00:00,EMP-257,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 18:00:00,VIS-2650,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-19 19:00:00,EMP-721,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-19 20:00:00,VIS-4877,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-19 21:00:00,VIS-7985,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-20 00:00:00,EMP-179,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 03:00:00,VIS-9434,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-20 06:00:00,VIS-7239,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-20 07:00:00,EMP-378,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 08:00:00,EMP-679,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 09:00:00,EMP-115,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 09:00:00,CONT-456,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-20 10:00:00,EMP-562,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 11:00:00,EMP-507,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 12:00:00,VIS-2891,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-20 13:00:00,VIS-6396,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-20 14:00:00,EMP-791,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 15:00:00,EMP-270,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 16:00:00,EMP-567,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 17:00:00,EMP-563,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 18:00:00,EMP-362,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 19:00:00,EMP-830,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 20:00:00,EMP-852,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-20 21:00:00,EMP-204,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 00:00:00,EMP-827,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 03:00:00,EMP-794,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 06:00:00,EMP-428,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 09:00:00,VIS-8641,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-21 12:00:00,EMP-484,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 15:00:00,EMP-822,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 18:00:00,EMP-639,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-21 19:00:00,VIS-2520,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-21 21:00:00,EMP-689,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-22 00:00:00,EMP-809,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-22 03:00:00,VIS-4860,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-22 06:00:00,EMP-610,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-22 09:00:00,VIS-4063,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-22 12:00:00,EMP-894,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-22 15:00:00,VIS-6495,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-22 18:00:00,EMP-309,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-22 21:00:00,EMP-895,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 00:00:00,EMP-850,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 03:00:00,EMP-764,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 05:00:00,CONT-479,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-23 06:00:00,EMP-740,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 07:00:00,EMP-303,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 08:00:00,EMP-791,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 09:00:00,EMP-311,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 10:00:00,EMP-294,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 11:00:00,EMP-824,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 12:00:00,EMP-398,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 13:00:00,EMP-508,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 14:00:00,EMP-567,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 15:00:00,EMP-698,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 16:00:00,VIS-8931,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-23 17:00:00,EMP-538,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 18:00:00,EMP-774,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 19:00:00,EMP-212,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 20:00:00,EMP-608,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-23 21:00:00,EMP-312,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 00:00:00,EMP-242,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 03:00:00,EMP-397,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 06:00:00,EMP-735,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 07:00:00,EMP-178,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 08:00:00,VIS-7773,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-24 09:00:00,EMP-483,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 10:00:00,EMP-530,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 11:00:00,EMP-405,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 12:00:00,VIS-3425,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-24 13:00:00,EMP-788,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 14:00:00,VIS-1117,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-24 15:00:00,EMP-546,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 15:00:00,VIS-2274,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-24 16:00:00,EMP-577,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 17:00:00,EMP-769,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 18:00:00,EMP-656,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 19:00:00,EMP-754,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 20:00:00,EMP-471,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-24 21:00:00,EMP-240,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 00:00:00,EMP-413,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 03:00:00,EMP-407,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 06:00:00,VIS-1034,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-25 07:00:00,EMP-778,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 08:00:00,EMP-228,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 09:00:00,EMP-856,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 10:00:00,EMP-418,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 11:00:00,EMP-797,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 12:00:00,EMP-645,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 13:00:00,EMP-334,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 14:00:00,EMP-290,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 15:00:00,EMP-315,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 16:00:00,EMP-309,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 17:00:00,EMP-820,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 18:00:00,VIS-6731,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-25 19:00:00,EMP-805,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 20:00:00,EMP-396,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-25 21:00:00,EMP-336,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 00:00:00,EMP-358,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 01:00:00,CONT-455,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-26 03:00:00,EMP-107,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 06:00:00,EMP-367,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 07:00:00,EMP-390,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 08:00:00,VIS-3136,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-26 09:00:00,EMP-450,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 10:00:00,EMP-886,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 11:00:00,EMP-368,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 12:00:00,EMP-726,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 13:00:00,EMP-334,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 14:00:00,EMP-694,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 15:00:00,VIS-3943,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-26 16:00:00,EMP-220,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 17:00:00,EMP-206,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 18:00:00,EMP-827,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 19:00:00,EMP-137,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 20:00:00,EMP-356,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-26 21:00:00,VIS-5612,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-27 00:00:00,EMP-603,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 03:00:00,EMP-828,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 06:00:00,EMP-120,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 07:00:00,EMP-429,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 08:00:00,EMP-134,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 09:00:00,EMP-689,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 10:00:00,EMP-332,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 11:00:00,VIS-5742,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-27 11:00:00,VIS-2323,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-27 12:00:00,EMP-542,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 13:00:00,EMP-482,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 14:00:00,EMP-715,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 15:00:00,EMP-897,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 16:00:00,EMP-232,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 17:00:00,EMP-358,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 18:00:00,VIS-9403,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-27 19:00:00,EMP-698,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 20:00:00,EMP-421,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-27 21:00:00,VIS-4794,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-28 00:00:00,EMP-788,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 03:00:00,EMP-873,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 06:00:00,EMP-294,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 09:00:00,VIS-6586,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-28 12:00:00,EMP-629,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 15:00:00,EMP-469,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 18:00:00,EMP-661,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 21:00:00,EMP-269,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-28 21:00:00,CONT-459,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1
+2026-11-29 00:00:00,EMP-548,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-29 03:00:00,VIS-1020,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-29 06:00:00,EMP-277,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-29 09:00:00,EMP-139,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-29 12:00:00,EMP-335,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-29 15:00:00,VIS-1367,Visitor,Conference & Boardrooms (All Floors),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-29 18:00:00,EMP-861,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-29 21:00:00,EMP-239,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 00:00:00,EMP-215,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 03:00:00,EMP-558,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 06:00:00,EMP-592,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 07:00:00,EMP-885,Employee,Engineering & Product Floors (6-8),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 07:00:00,VIS-2824,Visitor,Executive & Legal Suites (Floor 9),Expired QR Pass,0,Unauthorized Restricted Floor Attempt,High,1
+2026-11-30 08:00:00,EMP-852,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 09:00:00,VIS-2326,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 10:00:00,VIS-2347,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 11:00:00,EMP-740,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 12:00:00,EMP-567,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 13:00:00,VIS-6899,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 14:00:00,EMP-824,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 15:00:00,VIS-8111,Visitor,"Operations, HR & Finance (3-5)",QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 16:00:00,EMP-666,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 17:00:00,EMP-423,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 18:00:00,VIS-9680,Visitor,Main Lobby & Visitor Lounge,QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 19:00:00,VIS-3899,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-11-30 20:00:00,EMP-342,Employee,"Operations, HR & Finance (3-5)",Badge Swipe,1,Normal Entry Verified,Info,0
+2026-11-30 21:00:00,EMP-342,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 00:00:00,EMP-259,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 03:00:00,EMP-776,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 06:00:00,EMP-727,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 07:00:00,EMP-219,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 08:00:00,EMP-810,Employee,Basement Parking Levels B1-B2,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 09:00:00,EMP-523,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 10:00:00,VIS-6223,Visitor,Engineering & Product Floors (6-8),QR Pass,1,Normal Entry Verified,Info,0
+2026-12-01 11:00:00,VIS-2670,Visitor,Executive & Legal Suites (Floor 9),QR Pass,1,Normal Entry Verified,Info,0
+2026-12-01 12:00:00,VIS-7028,Visitor,Basement Parking Levels B1-B2,QR Pass,1,Normal Entry Verified,Info,0
+2026-12-01 13:00:00,EMP-446,Employee,Executive & Legal Suites (Floor 9),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 14:00:00,VIS-5812,Visitor,Cafeteria & Collaboration Atrium,QR Pass,1,Normal Entry Verified,Info,0
+2026-12-01 15:00:00,EMP-604,Employee,Main Lobby & Visitor Lounge,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 16:00:00,EMP-446,Employee,Conference & Boardrooms (All Floors),Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 17:00:00,EMP-331,Employee,Cafeteria & Collaboration Atrium,Badge Swipe,1,Normal Entry Verified,Info,0
+2026-12-01 17:00:00,CONT-496,Contractor,"Operations, HR & Finance (3-5)",Repeated Invalid Badge,0,Multiple Failed Badge Swipes (Door Forced Alarm),Medium,1

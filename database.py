@@ -168,13 +168,84 @@ def init_db() -> None:
             FOREIGN KEY (asset_id) REFERENCES ASSETS(asset_id)
         );
         """,
+        # Milestone 3 Zone Occupancy & Capacity Telemetry
+        """
+        CREATE TABLE IF NOT EXISTS ZONE_OCCUPANCY_TELEMETRY (
+            zone_occ_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            facility_id INTEGER NOT NULL,
+            timestamp TEXT NOT NULL,
+            zone_name TEXT NOT NULL,
+            zone_category TEXT NOT NULL,
+            capacity INTEGER NOT NULL,
+            occupancy_count INTEGER NOT NULL,
+            active_visitors INTEGER NOT NULL DEFAULT 0,
+            FOREIGN KEY (facility_id) REFERENCES FACILITIES(facility_id)
+        );
+        """,
+        # Milestone 3 Access Control, Visitor & CCTV Logs
+        """
+        CREATE TABLE IF NOT EXISTS ACCESS_CONTROL_LOGS (
+            log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            facility_id INTEGER NOT NULL,
+            timestamp TEXT NOT NULL,
+            person_id TEXT NOT NULL,
+            person_type TEXT NOT NULL,
+            zone_name TEXT NOT NULL,
+            entry_method TEXT NOT NULL,
+            access_granted INTEGER NOT NULL,
+            cctv_event TEXT NOT NULL,
+            severity TEXT NOT NULL,
+            is_threat INTEGER NOT NULL DEFAULT 0,
+            FOREIGN KEY (facility_id) REFERENCES FACILITIES(facility_id)
+        );
+        """,
+        # Milestone 4 Operational Expenditure Ledger
+        """
+        CREATE TABLE IF NOT EXISTS OPEX_LEDGER (
+            opex_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            facility_id INTEGER NOT NULL,
+            month_label TEXT NOT NULL,
+            category TEXT NOT NULL,
+            budget_usd REAL NOT NULL,
+            actual_usd REAL NOT NULL,
+            optimized_target_usd REAL NOT NULL,
+            FOREIGN KEY (facility_id) REFERENCES FACILITIES(facility_id)
+        );
+        """,
+        # Milestone 4 Vendor Contracts & Utilization
+        """
+        CREATE TABLE IF NOT EXISTS VENDOR_CONTRACTS (
+            vendor_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            facility_id INTEGER NOT NULL,
+            vendor_name TEXT NOT NULL,
+            service_category TEXT NOT NULL,
+            annual_contract_usd REAL NOT NULL,
+            utilization_pct REAL NOT NULL,
+            sla_score REAL NOT NULL,
+            potential_savings_usd REAL NOT NULL,
+            recommendation TEXT NOT NULL,
+            FOREIGN KEY (facility_id) REFERENCES FACILITIES(facility_id)
+        );
+        """,
+        # Milestone 4 Module 8 Alert & Automation Dispatch Log
+        """
+        CREATE TABLE IF NOT EXISTS NOTIFICATION_DISPATCH_LOG (
+            dispatch_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            facility_id INTEGER NOT NULL,
+            channel TEXT NOT NULL,
+            recipient TEXT NOT NULL,
+            message TEXT NOT NULL,
+            status TEXT NOT NULL,
+            dispatched_at TEXT NOT NULL,
+            FOREIGN KEY (facility_id) REFERENCES FACILITIES(facility_id)
+        );
+        """,
     ]
 
     with engine.begin() as conn:
         for stmt in statements:
             conn.execute(text(stmt))
 
-    # Auto-migrate older v1 DBs if missing power_factor
     inspector = inspect(engine)
     if "IOT_HVAC_TELEMETRY" in inspector.get_table_names():
         cols = {c["name"] for c in inspector.get_columns("IOT_HVAC_TELEMETRY")}
@@ -183,6 +254,7 @@ def init_db() -> None:
                 conn.execute(text("ALTER TABLE IOT_HVAC_TELEMETRY ADD COLUMN power_factor REAL NOT NULL DEFAULT 0.94;"))
 
 
+# ==================== MILESTONE 1 LOADERS ====================
 def load_merged_energy_data(facility_id: int = 1) -> pd.DataFrame:
     engine = get_engine()
     query = """
@@ -218,6 +290,7 @@ def load_floor_telemetry(facility_id: int = 1) -> pd.DataFrame:
     return df
 
 
+# ==================== MILESTONE 2 LOADERS & WRITERS ====================
 def load_asset_catalog(facility_id: int = 1) -> pd.DataFrame:
     engine = get_engine()
     query = """
@@ -308,12 +381,133 @@ def update_asset_status(asset_id: int, new_status: str) -> None:
         )
 
 
+# ==================== MILESTONE 3 LOADERS & WRITERS ====================
+def load_zone_occupancy(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    df = pd.read_sql_query(
+        text("""
+        SELECT timestamp, zone_name, zone_category, capacity, occupancy_count, active_visitors
+        FROM ZONE_OCCUPANCY_TELEMETRY
+        WHERE facility_id = :fid
+        ORDER BY timestamp ASC
+        """),
+        engine,
+        params={"fid": facility_id},
+    )
+    if not df.empty:
+        df["timestamp"] = pd.to_datetime(df["timestamp"])
+        df["utilization_pct"] = (df["occupancy_count"] / df["capacity"].clip(lower=1) * 100.0).round(1)
+    return df
+
+
+def load_access_control_logs(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    df = pd.read_sql_query(
+        text("""
+        SELECT log_id, timestamp, person_id, person_type, zone_name,
+               entry_method, access_granted, cctv_event, severity, is_threat
+        FROM ACCESS_CONTROL_LOGS
+        WHERE facility_id = :fid
+        ORDER BY timestamp DESC
+        """),
+        engine,
+        params={"fid": facility_id},
+    )
+    if not df.empty:
+        df["timestamp"] = pd.to_datetime(df["timestamp"])
+    return df
+
+
+def load_security_events(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    return pd.read_sql_query(
+        text("SELECT * FROM SECURITY_EVENTS WHERE facility_id = :fid ORDER BY event_id DESC"),
+        engine,
+        params={"fid": facility_id},
+    )
+
+
+def save_security_events(facility_id: int, events: list[dict]) -> None:
+    if not events:
+        return
+    engine = get_engine()
+    with engine.begin() as conn:
+        for ev in events:
+            existing = conn.execute(
+                text("SELECT COUNT(*) FROM SECURITY_EVENTS WHERE facility_id = :fid AND event_type = :et AND timestamp = :ts"),
+                {"fid": facility_id, "et": ev["event_type"], "ts": ev["timestamp"]},
+            ).scalar()
+            if existing == 0:
+                conn.execute(
+                    text("INSERT INTO SECURITY_EVENTS (facility_id, event_type, severity, timestamp) VALUES (:fid, :et, :sev, :ts)"),
+                    {"fid": facility_id, "et": ev["event_type"], "sev": ev["severity"], "ts": ev["timestamp"]},
+                )
+
+
+# ==================== MILESTONE 4 LOADERS & WRITERS ====================
+def load_opex_ledger(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    return pd.read_sql_query(
+        text("SELECT * FROM OPEX_LEDGER WHERE facility_id = :fid ORDER BY opex_id ASC"),
+        engine,
+        params={"fid": facility_id},
+    )
+
+
+def load_vendor_contracts(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    return pd.read_sql_query(
+        text("SELECT * FROM VENDOR_CONTRACTS WHERE facility_id = :fid ORDER BY potential_savings_usd DESC"),
+        engine,
+        params={"fid": facility_id},
+    )
+
+
+def load_notification_log(facility_id: int = 1) -> pd.DataFrame:
+    engine = get_engine()
+    return pd.read_sql_query(
+        text("SELECT * FROM NOTIFICATION_DISPATCH_LOG WHERE facility_id = :fid ORDER BY dispatch_id DESC"),
+        engine,
+        params={"fid": facility_id},
+    )
+
+
+def log_notification_dispatch(facility_id: int, channel: str, recipient: str, message: str, status: str = "Sent") -> None:
+    engine = get_engine()
+    now_str = pd.Timestamp.now().strftime("%Y-%m-%d %H:%M:%S")
+    with engine.begin() as conn:
+        conn.execute(
+            text("""
+            INSERT INTO NOTIFICATION_DISPATCH_LOG (facility_id, channel, recipient, message, status, dispatched_at)
+            VALUES (:fid, :ch, :rec, :msg, :st, :ts)
+            """),
+            {"fid": facility_id, "ch": channel, "rec": recipient, "msg": message, "st": status, "ts": now_str},
+        )
+
+
+def save_cost_report(facility_id: int, category: str, amount: float, report_date: str) -> None:
+    engine = get_engine()
+    with engine.begin() as conn:
+        existing = conn.execute(
+            text("SELECT COUNT(*) FROM COST_REPORTS WHERE facility_id = :fid AND category = :cat AND report_date = :rd"),
+            {"fid": facility_id, "cat": category, "rd": report_date},
+        ).scalar()
+        if existing == 0:
+            conn.execute(
+                text("INSERT INTO COST_REPORTS (facility_id, category, amount, report_date) VALUES (:fid, :cat, :amt, :rd)"),
+                {"fid": facility_id, "cat": category, "amt": round(float(amount), 2), "rd": report_date},
+            )
+
+
+# ==================== SHARED UTILITIES ====================
 def fetch_table(table_name: str, limit: int = 250) -> pd.DataFrame:
     allowed = {
         "FACILITIES", "ASSETS", "ENERGY_USAGE", "OCCUPANCY_RECORDS",
         "MAINTENANCE_RECORDS", "SECURITY_EVENTS", "COST_REPORTS",
         "ALERTS", "IOT_HVAC_TELEMETRY", "FLOOR_TELEMETRY",
         "ASSET_IOT_TELEMETRY", "ASSET_LIFECYCLE",
+        "ZONE_OCCUPANCY_TELEMETRY", "ACCESS_CONTROL_LOGS",
+        "OPEX_LEDGER", "VENDOR_CONTRACTS", "NOTIFICATION_DISPATCH_LOG",
     }
     if table_name not in allowed:
         raise ValueError(f"Invalid table: {table_name}")
